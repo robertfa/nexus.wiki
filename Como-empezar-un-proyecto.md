@@ -1,7 +1,7 @@
 # Front
  - Quasar y Vue, quasar ya incluye el vue solo instalar quasar.
  - Se gasta Axio per a fer les peticions al back(conectar back y front) be instalat en quasar 
-configurar en quasar devServer
+ - configurar en quasar devServer , para enmascar la url
 ```       
       devServer: {
           open: true,
