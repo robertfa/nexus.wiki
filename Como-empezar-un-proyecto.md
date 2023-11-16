@@ -1,6 +1,21 @@
 # Front
- - Quasar y Vue, quasar ya incluye el vue solo instalar quasar .
+ - Quasar y Vue, quasar ya incluye el vue solo instalar quasar.
+ - Se gasta Axio per a fer les peticions al back(conectar back y front) be instalat en quasar 
+configurar en quasar devServer
+```       
+      devServer: {
+          open: true,
+          proxy: {
+              // proxy all requests starting with /api to jsonplaceholder
+              '/api': {
+                  target: 'http://localhost:3000/',
+                  changeOrigin: true,
+                  rewrite: (path) => path.replace('/api', ''),
+              },
+          },
+```
 
 # Back
  - node js servidor/plataforma web.
- - express sirve para las rutas .
+ - express sirve para las rutas.   (proyecto nestJs)
+ - mysql2 driver/framework para hacer llamadas al servidor sql   (proyecto: moongose)
