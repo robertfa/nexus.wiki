@@ -14,8 +14,11 @@
               },
           },
 ```
+-- Arrancar front quasar dev
 
 # Back
  - node js servidor/plataforma web.
  - express sirve para las rutas.   (proyecto nestJs)
  - mysql2 driver/framework para hacer llamadas al servidor sql   (proyecto: moongose)
+
+--Arrancar back npm run dev
