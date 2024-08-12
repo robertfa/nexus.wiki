@@ -25,5 +25,6 @@
 
 # Docker
 Al iniciar la base de datos necesitas crear un docker
+
 docker-compose up -d
 
