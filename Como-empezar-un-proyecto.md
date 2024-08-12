@@ -22,3 +22,8 @@
  - mysql2 driver/framework para hacer llamadas al servidor sql   (proyecto: moongose)
 
 --Arrancar back npm run dev
+
+# Docker
+Al iniciar la base de datos necesitas crear un docker
+docker-compose up -d
+
