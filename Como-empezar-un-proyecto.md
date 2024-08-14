@@ -1,3 +1,12 @@
+# Empezar
+-Instalar git para windows
+https://git-scm.com/download/win
+
+``` 
+git config --global user.name "Tu Nombre"
+git config --global user.email "tuemail@example.com"
+
+```
 # Front
  - Quasar y Vue, quasar ya incluye el vue solo instalar quasar.
  - Se gasta Axio per a fer les peticions al back(conectar back y front) be instalat en quasar 
